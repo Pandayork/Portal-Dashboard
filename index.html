@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Dashboards | UTA</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f3f4f6;
+      color: #111827;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+    h1 { color: #19335A; margin-bottom: 0.5rem; text-align: center; }
+    p.subtitulo { color: #4b5563; margin-bottom: 2.5rem; text-align: center; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 800px;
+      width: 100%;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 4px solid #19335A;
+    }
+    .card h2 { margin-top: 0; font-size: 1.25rem; color: #19335A; }
+    .card p { color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .btn {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: 0.75rem 1.25rem;
+      background-color: #19335A;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+    .btn:hover { background-color: #254b85; }
+  </style>
+</head>
+<body>
+  <h1>Sistema de Seguimiento Institucional</h1>
+  <p class="subtitulo">Selecciona el módulo al que deseas ingresar</p>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <h2>Planes de Gestión Académica</h2>
+        <p>Seguimiento de actividades, indicadores, responsables y estado de avance por unidad.</p>
+      </div>
+      <a class="btn" href="https://dashboard-pdg-tdxdhvog8equhynzhwtvqs.streamlit.app/" target="_blank">Abrir Dashboard PDG</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Seguimiento de Egresados</h2>
+        <p>Resultados de encuestas, análisis de calidad de datos y panel administrativo.</p>
+      </div>
+      <a class="btn" href="https://dashboard-encuesta-egresados.streamlit.app/" target="_blank">Abrir Dashboard Egresados</a>
+    </div>
+  </div>
+</body>
+</html>
